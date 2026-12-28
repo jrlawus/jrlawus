@@ -10,6 +10,7 @@
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/jrlawus/configure-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/jrlawus/azure-network-protocols)
   - [Enabling & Unlocking Accounts and Resetting Passwords](https://github.com/jrlawus/accounts-passwords)
+  - [VPN Setup and Usage](https://github.com/jrlawus/accounts-passwords)
 
 <h2>🤳Connect with me:</h2>
 
